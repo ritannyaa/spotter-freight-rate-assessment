@@ -1,0 +1,60 @@
+{
+  "model_name": "HGBR_DecSafe_NoDOY",
+  "random_seed": 42,
+  "train_rows": 48000,
+  "n_features": 33,
+  "feature_names": [
+    "distance",
+    "weight_clean",
+    "weight_was_negative",
+    "weight_isna",
+    "eq_dry_van",
+    "eq_flatbed",
+    "eq_reefer",
+    "haversine_miles",
+    "circuity",
+    "log_distance",
+    "inv_distance",
+    "delta_lat",
+    "delta_lon",
+    "abs_delta_lat",
+    "abs_delta_lon",
+    "bearing_sin",
+    "bearing_cos",
+    "weight_per_mile",
+    "pickup_lat",
+    "pickup_lon",
+    "delivery_lat",
+    "delivery_lon",
+    "pickup_cluster",
+    "delivery_cluster",
+    "pickup_knn_rpm",
+    "delivery_knn_rpm",
+    "dow",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "te_pickup_rpm",
+    "te_delivery_rpm",
+    "te_lane_rpm"
+  ],
+  "winsor_quantiles_rpm": [
+    0.7462,
+    6.31433
+  ],
+  "n_iter_": 90,
+  "validation_predictions_summary": {
+    "rows": 12000,
+    "min": 186.69,
+    "median": 2052.64,
+    "mean": 2378.44,
+    "max": 7148.76
+  },
+  "december_predictions_summary": {
+    "rows": 31,
+    "min": 816.34,
+    "median": 826.03,
+    "mean": 824.99,
+    "max": 831.39
+  }
+}

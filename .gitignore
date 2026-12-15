@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+outputs/.mplconfig/
+data/
+freight-rate-ml-assessment-1-.pdf
+validation_predictions.csv
+outputs/models/*.pkl

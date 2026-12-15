@@ -1,0 +1,76 @@
+model,split,fit_sec,rmse,mae,medae,r2,mape_pct,p95_abs_err,notes
+HGBR_L2_NoWin,chrono_sep_oct,4.95,634.63,116.893,40.46,0.82706,5.284,220.4,Reference: no winsor
+HGBR_L2_WinTarget,chrono_sep_oct,4.42,635.087,115.566,38.449,0.82681,4.981,220.946,0.5-99.5% target clip
+HGBR_L2_WinBoth,chrono_sep_oct,5.4,635.104,115.183,38.171,0.8268,4.972,218.432,0.5-99.5% target+FE clip
+HGBR_L2_WinBoth_NoDOY,chrono_sep_oct,3.97,636.465,117.452,41.153,0.82606,5.059,228.116,No doy_sin/cos
+HGBR_L1_WinBoth,chrono_sep_oct,19.74,638.816,127.145,52.365,0.82477,5.67,237.43,L1 + WinBoth
+HGBR_L1_WinBoth_NoDOY,chrono_sep_oct,20.02,639.398,127.256,53.454,0.82445,5.263,230.405,L1 + WinBoth + NoDOY
+ET_WinBoth,chrono_sep_oct,36.5,634.82,114.304,39.524,0.82695,5.024,201.645,ExtraTrees + WinBoth
+ET_WinBoth_NoDOY,chrono_sep_oct,34.87,637.062,118.414,42.357,0.82573,5.061,226.096,ExtraTrees + WinBoth + NoDOY
+HGBR_DecSafe_NoDOY,chrono_sep_oct,6.1,631.036,110.94,36.107,0.82901,4.902,199.492,No market_index/quote_signal
+Blend_DOY_L2_L1_70_30,chrono_sep_oct,0.0,635.087,113.307,38.706,0.82681,4.915,202.32,0.70*HGBR_L2_WinBoth + 0.30*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_50_50,chrono_sep_oct,0.0,635.615,114.733,40.895,0.82652,5.012,204.104,0.50*HGBR_L2_WinBoth + 0.50*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_ET_55_25_20,chrono_sep_oct,0.0,634.755,111.923,37.705,0.82699,4.867,199.769,0.55*HGBR_L2_WinBoth + 0.25*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_DOY_L2_L1_ET_45_35_20,chrono_sep_oct,0.0,635.02,112.583,39.007,0.82684,4.914,199.701,0.45*HGBR_L2_WinBoth + 0.35*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_NoDOY_L2_L1_70_30,chrono_sep_oct,0.0,636.588,116.327,41.076,0.82599,4.949,215.048,0.70*HGBR_L2_WinBoth_NoDOY + 0.30*HGBR_L1_WinBoth_NoDOY
+Blend_NoDOY_L2_L1_ET_55_25_20,chrono_sep_oct,0.0,636.427,115.279,40.126,0.82608,4.905,213.032,0.55*HGBR_L2_WinBoth_NoDOY + 0.25*HGBR_L1_WinBoth_NoDOY + 0.20*ET_WinBoth_NoDOY
+HGBR_L2_NoWin,chrono_oct_only,5.51,650.247,127.217,44.013,0.81904,5.886,255.963,Reference: no winsor
+HGBR_L2_WinTarget,chrono_oct_only,3.28,650.272,124.548,43.988,0.81902,5.718,241.427,0.5-99.5% target clip
+HGBR_L2_WinBoth,chrono_oct_only,6.93,650.755,125.743,42.747,0.81875,5.713,248.851,0.5-99.5% target+FE clip
+HGBR_L2_WinBoth_NoDOY,chrono_oct_only,6.0,649.625,117.469,38.498,0.81938,5.377,208.424,No doy_sin/cos
+HGBR_L1_WinBoth,chrono_oct_only,21.36,656.777,153.784,79.593,0.81538,7.912,275.835,L1 + WinBoth
+HGBR_L1_WinBoth_NoDOY,chrono_oct_only,20.07,653.209,121.743,43.604,0.81738,5.501,210.616,L1 + WinBoth + NoDOY
+ET_WinBoth,chrono_oct_only,40.31,651.6,124.786,45.299,0.81828,5.782,221.921,ExtraTrees + WinBoth
+ET_WinBoth_NoDOY,chrono_oct_only,28.39,650.442,115.701,37.878,0.81893,5.293,209.067,ExtraTrees + WinBoth + NoDOY
+HGBR_DecSafe_NoDOY,chrono_oct_only,2.83,645.946,110.043,33.254,0.82142,5.147,186.68,No market_index/quote_signal
+Blend_DOY_L2_L1_70_30,chrono_oct_only,0.0,651.139,129.174,50.682,0.81854,6.074,239.73,0.70*HGBR_L2_WinBoth + 0.30*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_50_50,chrono_oct_only,0.0,652.075,134.463,58.075,0.81802,6.513,242.804,0.50*HGBR_L2_WinBoth + 0.50*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_ET_55_25_20,chrono_oct_only,0.0,650.875,127.081,49.231,0.81869,5.971,229.671,0.55*HGBR_L2_WinBoth + 0.25*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_DOY_L2_L1_ET_45_35_20,chrono_oct_only,0.0,651.334,129.681,52.657,0.81843,6.182,231.61,0.45*HGBR_L2_WinBoth + 0.35*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_NoDOY_L2_L1_70_30,chrono_oct_only,0.0,649.789,114.02,36.357,0.81929,5.226,197.668,0.70*HGBR_L2_WinBoth_NoDOY + 0.30*HGBR_L1_WinBoth_NoDOY
+Blend_NoDOY_L2_L1_ET_55_25_20,chrono_oct_only,0.0,649.683,112.89,35.856,0.81935,5.177,195.772,0.55*HGBR_L2_WinBoth_NoDOY + 0.25*HGBR_L1_WinBoth_NoDOY + 0.20*ET_WinBoth_NoDOY
+HGBR_L2_NoWin,unseen_city_4fold,18.66,607.582,122.64,45.092,0.83433,5.596,269.605,Reference: no winsor
+HGBR_L2_WinTarget,unseen_city_4fold,18.52,604.969,110.514,36.129,0.83575,4.932,229.977,0.5-99.5% target clip
+HGBR_L2_WinBoth,unseen_city_4fold,18.12,604.77,110.864,36.146,0.83586,4.925,233.795,0.5-99.5% target+FE clip
+HGBR_L2_WinBoth_NoDOY,unseen_city_4fold,18.22,605.633,113.732,38.794,0.83539,5.078,236.816,No doy_sin/cos
+HGBR_L1_WinBoth,unseen_city_4fold,49.77,600.584,82.13,19.862,0.83812,3.758,113.451,L1 + WinBoth
+HGBR_L1_WinBoth_NoDOY,unseen_city_4fold,61.32,601.877,90.478,24.102,0.83743,4.112,149.707,L1 + WinBoth + NoDOY
+ET_WinBoth,unseen_city_4fold,68.33,602.897,100.401,30.981,0.83688,4.547,184.82,ExtraTrees + WinBoth
+ET_WinBoth_NoDOY,unseen_city_4fold,62.04,603.803,105.958,35.249,0.83638,4.794,201.569,ExtraTrees + WinBoth + NoDOY
+HGBR_DecSafe_NoDOY,unseen_city_4fold,16.22,610.782,136.152,56.735,0.83258,6.061,306.1,No market_index/quote_signal
+Blend_DOY_L2_L1_70_30,unseen_city_4fold,0.0,602.503,99.207,29.154,0.83709,4.42,187.053,0.70*HGBR_L2_WinBoth + 0.30*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_50_50,unseen_city_4fold,0.0,601.471,92.308,25.136,0.83765,4.128,159.368,0.50*HGBR_L2_WinBoth + 0.50*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_ET_55_25_20,unseen_city_4fold,0.0,602.127,97.256,28.104,0.83729,4.342,178.232,0.55*HGBR_L2_WinBoth + 0.25*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_DOY_L2_L1_ET_45_35_20,unseen_city_4fold,0.0,601.626,93.828,26.124,0.83756,4.196,164.038,0.45*HGBR_L2_WinBoth + 0.35*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_NoDOY_L2_L1_70_30,unseen_city_4fold,0.0,603.615,103.869,32.516,0.83649,4.636,199.218,0.70*HGBR_L2_WinBoth_NoDOY + 0.30*HGBR_L1_WinBoth_NoDOY
+Blend_NoDOY_L2_L1_ET_55_25_20,unseen_city_4fold,0.0,603.236,102.343,31.85,0.83669,4.576,191.659,0.55*HGBR_L2_WinBoth_NoDOY + 0.25*HGBR_L1_WinBoth_NoDOY + 0.20*ET_WinBoth_NoDOY
+HGBR_L2_NoWin,st_sep_oct_seen,2.82,624.591,125.651,44.199,0.82839,5.504,274.601,Reference: no winsor
+HGBR_L2_WinTarget,st_sep_oct_seen,3.0,623.869,117.816,38.739,0.82879,5.077,245.339,0.5-99.5% target clip
+HGBR_L2_WinBoth,st_sep_oct_seen,2.98,624.235,118.085,39.474,0.82859,5.091,237.732,0.5-99.5% target+FE clip
+HGBR_L2_WinBoth_NoDOY,st_sep_oct_seen,2.75,627.194,123.707,46.802,0.82696,5.357,249.068,No doy_sin/cos
+HGBR_L1_WinBoth,st_sep_oct_seen,10.85,628.686,128.824,56.939,0.82613,5.883,236.97,L1 + WinBoth
+HGBR_L1_WinBoth_NoDOY,st_sep_oct_seen,10.87,628.246,125.516,52.757,0.82638,5.258,226.43,L1 + WinBoth + NoDOY
+ET_WinBoth,st_sep_oct_seen,14.84,623.448,113.567,39.947,0.82902,5.072,201.399,ExtraTrees + WinBoth
+ET_WinBoth_NoDOY,st_sep_oct_seen,27.71,626.206,116.86,42.731,0.8275,5.133,221.24,ExtraTrees + WinBoth + NoDOY
+HGBR_DecSafe_NoDOY,st_sep_oct_seen,2.56,620.09,115.295,39.105,0.83085,5.147,221.674,No market_index/quote_signal
+Blend_DOY_L2_L1_70_30,st_sep_oct_seen,0.0,624.066,114.737,39.829,0.82868,5.015,217.768,0.70*HGBR_L2_WinBoth + 0.30*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_50_50,st_sep_oct_seen,0.0,624.672,115.784,42.323,0.82835,5.135,207.669,0.50*HGBR_L2_WinBoth + 0.50*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_ET_55_25_20,st_sep_oct_seen,0.0,623.574,112.492,38.413,0.82895,4.946,208.65,0.55*HGBR_L2_WinBoth + 0.25*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_DOY_L2_L1_ET_45_35_20,st_sep_oct_seen,0.0,623.879,112.938,39.939,0.82878,5.003,203.985,0.45*HGBR_L2_WinBoth + 0.35*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_NoDOY_L2_L1_70_30,st_sep_oct_seen,0.0,626.32,119.323,44.2,0.82744,5.137,227.184,0.70*HGBR_L2_WinBoth_NoDOY + 0.30*HGBR_L1_WinBoth_NoDOY
+Blend_NoDOY_L2_L1_ET_55_25_20,st_sep_oct_seen,0.0,625.927,117.003,43.036,0.82765,5.056,222.225,0.55*HGBR_L2_WinBoth_NoDOY + 0.25*HGBR_L1_WinBoth_NoDOY + 0.20*ET_WinBoth_NoDOY
+HGBR_L2_NoWin,st_sep_oct_unseen,2.15,666.186,129.329,47.402,0.82081,5.527,267.572,Reference: no winsor
+HGBR_L2_WinTarget,st_sep_oct_unseen,2.11,667.725,123.786,41.247,0.81998,5.174,237.335,0.5-99.5% target clip
+HGBR_L2_WinBoth,st_sep_oct_unseen,2.93,667.467,123.136,41.289,0.82012,5.132,237.091,0.5-99.5% target+FE clip
+HGBR_L2_WinBoth_NoDOY,st_sep_oct_unseen,2.87,668.621,127.134,45.299,0.81949,5.238,246.264,No doy_sin/cos
+HGBR_L1_WinBoth,st_sep_oct_unseen,11.71,667.806,137.026,58.364,0.81993,6.17,265.209,L1 + WinBoth
+HGBR_L1_WinBoth_NoDOY,st_sep_oct_unseen,16.26,668.111,129.099,53.612,0.81977,5.336,234.616,L1 + WinBoth + NoDOY
+ET_WinBoth,st_sep_oct_unseen,16.57,664.756,120.138,43.15,0.82158,5.077,222.231,ExtraTrees + WinBoth
+ET_WinBoth_NoDOY,st_sep_oct_unseen,16.0,666.723,122.189,41.958,0.82052,5.064,239.058,ExtraTrees + WinBoth + NoDOY
+HGBR_DecSafe_NoDOY,st_sep_oct_unseen,4.81,662.774,120.394,40.997,0.82264,5.214,220.777,No market_index/quote_signal
+Blend_DOY_L2_L1_70_30,st_sep_oct_unseen,0.0,666.057,119.621,40.149,0.82088,4.963,217.387,0.70*HGBR_L2_WinBoth + 0.30*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_50_50,st_sep_oct_unseen,0.0,665.837,121.444,43.678,0.82099,5.128,222.206,0.50*HGBR_L2_WinBoth + 0.50*HGBR_L1_WinBoth
+Blend_DOY_L2_L1_ET_55_25_20,st_sep_oct_unseen,0.0,665.414,117.829,39.356,0.82122,4.898,210.554,0.55*HGBR_L2_WinBoth + 0.25*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_DOY_L2_L1_ET_45_35_20,st_sep_oct_unseen,0.0,665.322,118.845,41.08,0.82127,4.982,213.277,0.45*HGBR_L2_WinBoth + 0.35*HGBR_L1_WinBoth + 0.20*ET_WinBoth
+Blend_NoDOY_L2_L1_70_30,st_sep_oct_unseen,0.0,667.421,122.854,42.931,0.82014,5.031,231.622,0.70*HGBR_L2_WinBoth_NoDOY + 0.30*HGBR_L1_WinBoth_NoDOY
+Blend_NoDOY_L2_L1_ET_55_25_20,st_sep_oct_unseen,0.0,666.901,120.868,40.275,0.82042,4.954,232.895,0.55*HGBR_L2_WinBoth_NoDOY + 0.25*HGBR_L1_WinBoth_NoDOY + 0.20*ET_WinBoth_NoDOY
